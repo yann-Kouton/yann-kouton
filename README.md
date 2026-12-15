@@ -8,13 +8,6 @@ Portfolio : [esmelo.vercel.app](https://esmelo.vercel.app/) · Blog : [esmelo.ve
 
 ---
 
-## Expérience
-
-- **Développeur freelance, BAT & PREFAB** (depuis février 2026) : site web, ERP sur mesure déployé en local et agent IA qui répond aux e-mails de l'entreprise.
-- **CTO, [Yamarché](https://www.yamarche.com/)** (juillet – novembre 2026) : architecture et pilotage du MVP (application à trois espaces : client, vendeur, admin), équipe technique de 4 personnes.
-- **Stage d'immersion, Pharmacie Sainte Marie Majeure** (juillet 2026) : application STEM de suivi patients (React, Firebase, assistant IA).
-- **Data Scientist et développeur full-stack, freelance** (depuis 2021) : modèles de Machine Learning, applications web et mobiles, scraping.
-
 ## Domaines d'expertise
 
 - **Data Science et Machine Learning** : modélisation, analyse statistique, validation croisée, SHAP
