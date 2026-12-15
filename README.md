@@ -1,38 +1,25 @@
-<table>
-  <tr>
-    <td width="200" align="center">
-      <img src="https://media.licdn.com/dms/image/v2/D4E35AQHw7vsQT2aEow/profile-framedphoto-shrink_200_200/B4EZ4UWyDlHYAY-/0/1778457977562?e=1795384800&v=beta&t=H6Uq_o4MWA1awZx2jnKPPjB4iVcUUrv7O1fIFNeur34" alt="Kouton Vignon Esmel Yann Kevin" width="180">
-    </td>
-    <td>
-      <h1>Kouton Vignon Esmel Yann Kevin</h1>
-      <b>Data Scientist & Développeur Full-Stack | CTO chez Yamarché | Abidjan, Côte d'Ivoire</b>
-      <br><br>
-      Étudiant en Master 2 Data Science, titulaire d'une licence 3 en Économie-Statistique. Je conçois des produits d'intelligence artificielle de bout en bout, de l'algorithme à l'interface.
-      <br><br>
-      Portfolio : <a href="https://esmelo.vercel.app/">esmelo.vercel.app</a>
-    </td>
-  </tr>
-</table>
+# Kouton Vignon Esmel Yann Kevin
+
+**Data Scientist & Développeur Full-Stack | Étudiant en Master 2 Data Science (UFHB) | Abidjan, Côte d'Ivoire**
+
+Étudiant en Master 2 Data Science, titulaire d'une licence en Économie-Statistique. Je conçois des solutions de bout en bout, de la donnée brute au modèle déployé et monitoré. Actuellement à la recherche d'un stage de fin d'études en Data Science, Machine Learning, NLP et IA générative.
+
+Portfolio : [esmelo.vercel.app](https://esmelo.vercel.app/) · Blog : [esmelo.vercel.app/blog](https://esmelo.vercel.app/blog)
 
 ---
 
-## Expérience actuelle
+## Expérience
 
-<a href="https://www.yamarche.com/">
-  <img src="https://www.yamarche.com/logo.png" alt="Logo Yamarché" height="70">
-</a>
-
-**CTO (Chief Technology Officer) chez [Yamarché](https://www.yamarche.com/)**
-
-Yâmarché est une plateforme de marché virtuel qui rapproche le marché local des consommateurs. Notre mission est de simplifier les courses du quotidien. Commander en quelques clics, planifier selon son budget et recevoir à domicile des produits sains, traçables et de qualité, sans avoir à se déplacer.
-
-Mes responsabilités : définition de l'architecture technique, pilotage du développement web et mobile, encadrement de l'équipe technique, recherche et développement.
+- **Développeur freelance, BAT & PREFAB** (depuis février 2026) : site web, ERP sur mesure déployé en local et agent IA qui répond aux e-mails de l'entreprise.
+- **CTO, [Yamarché](https://www.yamarche.com/)** (juillet – novembre 2026) : architecture et pilotage du MVP (application à trois espaces : client, vendeur, admin), équipe technique de 4 personnes.
+- **Stage d'immersion, Pharmacie Sainte Marie Majeure** (juillet 2026) : application STEM de suivi patients (React, Firebase, assistant IA).
+- **Data Scientist et développeur full-stack, freelance** (depuis 2021) : modèles de Machine Learning, applications web et mobiles, scraping.
 
 ## Domaines d'expertise
 
-- **Data Science et Machine Learning** : modélisation, analyse statistique, NLP
-- **Deep Learning** : réseaux de neurones, entraînement et déploiement de modèles
-- **Produits IA** : intégration de modèles dans des applications réelles
+- **Data Science et Machine Learning** : modélisation, analyse statistique, validation croisée, SHAP
+- **Deep Learning et NLP** : MLP, CNN, CamemBERT, RAG, agents IA
+- **MLOps** : FastAPI, Docker, intégration continue, monitoring
 - **Développement web et mobile** : du backend au frontend
 
 ## Stack technique
@@ -41,43 +28,80 @@ Mes responsabilités : définition de l'architecture technique, pilotage du dév
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![Scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
 
 ## Projets
 
-### Économétrie Spatiale — Migrations et Instabilité
-Application Shiny interactive présentant un modèle DSDM (Dynamic Spatial Durbin Model) pour analyser les effets directs et indirects de la migration et du PIB sur l'instabilité sociale en Afrique subsaharienne. Le modèle intègre des matrices de pondération spatiale (KNN, contiguïté, connectivité migratoire) et propose des estimations GMM et MLE avec calcul des impacts totaux, directs et indirects.
-**Technologies :** R, Shiny, Économétrie spatiale, DSDM, GMM, MLE
+### [Campus-IA UFHB — assistant RAG](https://campus-ia-sophos-six.vercel.app/)
+Assistant qui répond en français aux étudiants de l'UFHB à partir de 29 sources officielles, avec citations. Comparaison BM25 / dense / hybride (RRF) ; intentions : TF-IDF + régression logistique (F1 macro 0,648) contre CamemBERT (0,604).
+**Technologies :** Python, RAG, CamemBERT, React
 
-### SainteMM
-Plateforme de gestion de patients pour pharmaciens, avec assistant IA intégré : génération de formulaires de diagnostic, calcul de posologies et recherche médicale en temps réel sur le web.
-**Technologies :** React, LLM, RAG, Recherche temps réel
+### [Scoring Satisfaction — Aviation](https://esmeloo.vercel.app/)
+Classifieur de satisfaction passager (Gradient Boosting) : AUC 0,991 et accuracy 95,3 % sur 103 900 passagers, seuil optimisé par l'indice de Youden. API FastAPI et tableau de bord React.
+**Technologies :** scikit-learn, FastAPI, React
 
-### RH Pro+
-Moteur de matching CV / offre : parsing de fichiers PDF, score de compatibilité par proximité vectorielle et sélection dynamique du top-N des candidats les plus pertinents.
+### [Industrialisation d'un modèle de churn (MLOps)](https://github.com/yann-Kouton/tp-devops-churn)
+Pipeline reproductible avec porte qualité, API conteneurisée, monitoring et intégration continue.
+**Technologies :** Docker Compose, Prometheus, pytest, ruff
+
+### [BAT & PREFAB — Site web, ERP & agent IA](https://www.bat-prefab.com)
+Site web de l'entreprise et ERP sur mesure déployé en local (un ordinateur fait office de serveur, lancé par des scripts .bat). Un agent IA répond seul aux e-mails ou assiste l'équipe.
+**Technologies :** ERP sur mesure, Agent IA
+
+### [Peggy — agent IA de candidature](https://peggy-ai-tech.vercel.app/)
+Analyse l'écart offre / profil, rédige CV et lettre, score d'alignement des mots-clés en direct, modifications relues en diff, simulation d'entretiens à l'écrit comme à l'oral.
+**Technologies :** React, Node, LLM
+
+### Défi IA Pathfinder (en cours)
+Chef d'équipe SOPHOS (4 membres) dans un défi inter-universités UFHB / Université Rennes 2 : segmentation d'images, suivi des expériences sur GitHub, split de validation figé.
+**Technologies :** Python, Segmentation, Deep Learning
+
+### [Classification de fèves de cacao](https://kouton-et-madouce.streamlit.app/)
+Caractéristiques couleur et texture, KNN / SVM / Random Forest / XGBoost en validation croisée 5×3, CNN sur GPU, SHAP et Grad-CAM, application Streamlit.
+**Technologies :** Python, PyTorch, XGBoost, Streamlit
+
+### [Occupation des sols en Côte d'Ivoire](https://kouton-et-ouattara.vercel.app)
+Six séries d'expériences sur un MLP (optimiseurs, régularisation, déséquilibre des classes), analyse des erreurs SHAP et tableau de bord avec inférence dans le navigateur.
+**Technologies :** MLP, SHAP, React
+
+### [Yâmarché — MVP (ancien poste de CTO)](https://www.yamarche.com)
+Première version de la startup : budgétisation des courses du marché vivrier, livraison sécurisée, menus planifiés par IA. Application à trois espaces (client, vendeur, admin).
+**Technologies :** React, Firebase, Gemini, Mistral
+
+### [SainteMM](https://saintemm.vercel.app/dashboard)
+Application de suivi patients développée lors d'un stage en pharmacie : 6 rôles d'accès, statistiques, messagerie, assistant IA et SMS de rappel.
+**Technologies :** React, Firebase, Mistral
+
+### [RH Pro+](https://esmelo-rh-pro.hf.space/)
+Moteur de matching CV / offre : parsing PDF, score de compatibilité vectoriel, sélection dynamique du top-N.
 **Technologies :** Python, Embeddings, ATS
 
-### Compare CI
-Agrégateur de prix intelligent : moteur de scraping multi-plateformes couplé à une stack Supabase, pour comparer les prix instantanément et préserver le pouvoir d'achat en Côte d'Ivoire.
-**Technologies :** Scraping, Supabase, Comparateur
+### [Compare CI](https://esmelo-comparateur-ci.hf.space/)
+Agrégateur de prix : scraping de sites marchands ivoiriens, backend Python et application mobile.
+**Technologies :** Scraping, Python, Expo
 
-### Estimation Immobilière
-Modèle prédictif de prix immobilier à partir de la localisation, la surface et le nombre de pièces — pipeline complet, du traitement des données brutes à l'optimisation du modèle.
-**Technologies :** Python, Régression, Feature engineering
+### [Économétrie Spatiale — Migrations et Instabilité](https://esmel.shinyapps.io/econometrie/)
+Application Shiny : modèle DSDM, effets directs et indirects de la migration et du PIB sur l'instabilité sociale en Afrique subsaharienne (matrices KNN, contiguïté, estimations GMM / MLE).
+**Technologies :** R, Shiny, DSDM, GMM, MLE
 
-### EduShare
-Plateforme collaborative académique pour le partage de ressources entre étudiants, avec chat en temps réel, notifications et interface responsive.
+### [Estimation Immobilière](https://esmelo-immo.hf.space/)
+Modèle prédictif de prix immobilier à partir de la localisation, la surface et le nombre de pièces.
+**Technologies :** Python, Régression
+
+### [EduShare](https://esmelo-edushare.hf.space/)
+Plateforme collaborative académique : partage de ressources, chat en temps réel, notifications.
 **Technologies :** Flask, Supabase, DaisyUI
 
-### Scoring Satisfaction — Aviation
-Modèle de scoring de la satisfaction passager dans le secteur aérien, pour identifier les leviers d'amélioration de l'expérience client à partir de données d'enquête.
-**Technologies :** Python, Modélisation, Data viz
+### [Jeux de plateau — PWA](https://oh-my-es.vercel.app/)
+Jeux de stratégie traditionnels en local ou en ligne, avec comptes, salons, chat texte et vocal.
+**Technologies :** React, Firebase, PWA, WebRTC
 
 ## Articles de blog
 
@@ -89,10 +113,11 @@ Modèle de scoring de la satisfaction passager dans le secteur aérien, pour ide
 
 ## Statistiques GitHub
 
-![Stats GitHub](https://github-readme-stats.vercel.app/api?username=esmelo&show_icons=true&theme=tokyonight)
-![Langages](https://github-readme-stats.vercel.app/api/top-langs/?username=esmelo&layout=compact&theme=tokyonight)
+![Stats GitHub](https://github-readme-stats.vercel.app/api?username=yann-Kouton&show_icons=true&theme=tokyonight)
+![Langages](https://github-readme-stats.vercel.app/api/top-langs/?username=yann-Kouton&layout=compact&theme=tokyonight)
 
 ## Contact
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/vignon-esmel-kouton-5113a1284)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:particular.caribou.vkav@mask.me)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vignon-esmel-kouton-5113a1284)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:koutonesmel@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=vercel&logoColor=white)](https://esmelo.vercel.app/)
